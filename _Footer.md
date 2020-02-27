@@ -1,2 +1,2 @@
-Battle Ship<br />
-By - Shiviraj
+<h2>Battleship</h2>
+<p>By - Shiviraj</p>
