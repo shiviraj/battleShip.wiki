@@ -23,7 +23,6 @@
     </ul>
     <h2>Setting up the board</h2>
     <ol>
-      <li>Dock</li>
       <li>Your grid where you can place your ships.</li>
       <li>Enemy grid where you can fire on enemy's ship when game starts.</li>
       <li>Your fleet updates.</li>
